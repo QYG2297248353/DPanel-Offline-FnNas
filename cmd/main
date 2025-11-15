@@ -72,6 +72,7 @@ start_process() {
     
     HTTP_PROXY="${HTTP_PROXY_VALUE}" HTTPS_PROXY="${HTTP_PROXY_VALUE}" \
     "${APP_BIN}" \
+      server:start \
       -e APP_SERVER_PORT="${PORT}" \
       -e STORAGE_LOCAL_PATH="${DATA_PATH}" \
       >> "${LOG_FILE}" 2>&1 &

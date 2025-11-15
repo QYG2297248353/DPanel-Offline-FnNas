@@ -4,12 +4,12 @@
         "items": [
             {
                 "type": "tips",
-                "helpText": "由于某些原因，对于部分\t\tGit\t\t站点，Docker\t\tHub\t\t镜像，在中国大陆网络环境下无法直接访问。请自行配置网络代理"
+                "helpText": "由于某些原因，对于部分\tGit\t站点，Docker\t\tHub\t镜像，在中国大陆网络环境下无法直接访问。请自行配置网络代理"
             },
             {
                 "type": "text",
                 "field": "dpanel_proxy",
-                "label": "代理地址",
+                "label": "代理地址"
             }
         ]
     },
