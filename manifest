@@ -1,0 +1,16 @@
+appname         = dpanel
+version         = 1.9.1
+desc            = DPanel（轻量化容器管理面板） 优雅的管理 Docker、Podman 容器一个面板就够了！
+arch            = x86_64
+source          = thirdparty
+maintainer      = donknap
+maintainer_url  = https://github.com/donknap/dpanel
+distributor     = 萌森工作室
+distributor_url = https://github.com/QYG2297248353/AMMDS-Docker
+os_min_ver      = 0.9.0
+display_name    = DPanel
+ctl_stop        = true
+service_port    = 8086
+checkport       = true
+desktop_uidir   = ui
+desktop_applaunchname = dpanel.Application

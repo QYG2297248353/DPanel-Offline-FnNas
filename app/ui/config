@@ -1,0 +1,13 @@
+{
+    ".url": {
+        "dpanel.Application": {
+            "title": "DPanel",
+            "icon": "images/ICON_{0}.PNG",
+            "type": "iframe",
+            "protocol": "http",
+            "port": "8086",
+            "url": "/",
+            "allUsers": false
+        }
+    }
+}

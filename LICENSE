@@ -1,0 +1,74 @@
+<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f5f5f5;">
+    <div style="background-color: white; border-radius: 10px; padding: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+        <div style="text-align: center; border-bottom: 2px solid #e0e0e0; padding-bottom: 20px; margin-bottom: 30px;">
+            <h1 style="color: #2c3e50; margin: 0; font-size: 28px;">DPanel 软件许可协议</h1>
+        </div>
+
+        <div style="margin-bottom: 30px;">
+            <p style="color: #e74c3c; line-height: 1.6; font-weight: bold;">如不同意本协议的条款，请不要使用本软件。</p>
+        </div>
+
+        <p style="color: #34495e; line-height: 1.6;">
+            请仔细阅读本协议。一经复制、安装或使用本软件的所有或任何部分，您即接受本协议中规定的所有条款和条件。
+        </p>
+
+        <p style="color: #34495e; line-height: 1.6;">
+            您同意本协议与由您签署的任何通过谈判订立的书面协议一样。本协议可对您及对获得本软件并由他人代表其使用本软件的任何法律实体（包括但不仅限于您所属的团体、公司）强制执行。
+        </p>
+
+        <h2 style="color: #2980b9; border-left: 4px solid #3498db; padding-left: 15px; margin-top: 30px;">一、授权范围</h2>
+        <div style="margin-bottom: 30px;">
+            <p style="color: #34495e; line-height: 1.6;">
+                本授权协议适用且仅适用于【DPanel 轻量化容器管理面板】以下简称 DPanel，任何版本 DPanel 开发团队保留所有版权并对本授权协议的最终解释权。
+            </p>
+        </div>
+
+        <h2 style="color: #2980b9; border-left: 4px solid #3498db; padding-left: 15px; margin-top: 30px;">二、协议许可的权利</h2>
+        <div style="margin-bottom: 30px;">
+            <p style="color: #34495e; line-height: 1.6;">
+                您可以在完全遵守本最终用户授权协议的基础上，将本软件应用于非商业用途，而不必支付软件版权授权费用。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                您可以在协议规定的约束和限制范围内修改 DPanel 源代码或界面风格以适应您的网站要求。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                您拥有使用本软件构建的网站全部内容所有权，并独立承担与这些内容的相关法律义务。
+            </p>
+        </div>
+
+        <h2 style="color: #2980b9; border-left: 4px solid #3498db; padding-left: 15px; margin-top: 30px;">三、协议规定的约束和限制</h2>
+        <div style="margin-bottom: 30px;">
+            <p style="color: #34495e; line-height: 1.6;">
+                未获商业授权之前，不得将本软件用于商业用途（包括但不限于企业网站、经营性网站、以营利为目的或实现盈利的网站）。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                未经官方许可，不得对本软件或与之关联的商业授权进行出租、出售、抵押或发放子许可证。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                未经官方许可，禁止在 DPanel 的整体或任何部分基础上以发展任何派生版本、修改版本或第三方版本用于重新分发。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                严禁将本软件用于任何非法活动或违反国家法律、法规的行为。您必须遵守所有适用的法律和法规，包括但不限于版权法、知识产权法以及其他相关的法律法规。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                如果您未能遵守本协议的条款，您的授权将被终止，所被许可的权利将被收回，并承担相应法律责任。
+            </p>
+        </div>
+
+        <h2 style="color: #2980b9; border-left: 4px solid #3498db; padding-left: 15px; margin-top: 30px;">四、有限担保和免责声明</h2>
+        <div style="margin-bottom: 30px;">
+            <p style="color: #34495e; line-height: 1.6;">
+                软件及所附带的文件是作为不提供任何明确的或隐含的赔偿或担保的形式提供的。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                用户出于自愿而使用本软件，您必须了解使用本软件的风险，在尚未购买产品技术服务之前，我们不承诺对免费用户提供任何形式的技术支持、使用担保，也不承担任何因使用本软件而产生问题的相关责任。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                电子文本形式的授权协议如同双方书面签署的协议一样，具有完全的和等同的法律效力。您一旦开始确认本协议并安装 dpanel，即被视为完全理解并接受本协议的各项条款，在享有上述条款授予的权力的同时，受到相关的约束和限制。
+            </p>
+            <p style="color: #34495e; line-height: 1.6;">
+                协议许可范围以外的行为，将直接违反本授权协议并构成侵权，我们有权随时终止授权，责令停止损害，并保留追究相关责任的权力。
+            </p>
+        </div>
+    </div>
+</div>
