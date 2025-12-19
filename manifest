@@ -1,5 +1,5 @@
 appname         = dpanel
-version         = 1.9.1
+version         = 1.9.2
 desc            = DPanel（轻量化容器管理面板） 优雅的管理 Docker、Podman 容器一个面板就够了！
 arch            = x86_64
 source          = thirdparty
